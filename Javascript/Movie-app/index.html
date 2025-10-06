@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <style>
+        .worthy{
+            background: lightgreen;
+            color: black;
+        }
+        .boring{
+            background: black;
+            color: red;
+        }
+        .avg{
+            background: yellow;
+            color: brown;
+        }
+    </style>
+     <link rel="stylesheet" href="Src/output.css">
+</head>
+
+<body class="bg-neutral-900 font-sans m-0">
+
+
+    <header class="w-[800px] mx-auto my-8">
+        <div class="flex justify-center mb-4">
+            <img src="../Src/popcorn-icon_951778-22140.jpg" class="h-20 rounded-full" alt="">
+        </div>
+        <h2 class="text-neutral-300 font-black text-3xl text-center">Unlimited movies, TV shows and more</h2>
+        <p class="text-neutral-500 text-lg text-center">Ready to watch? Enter a movie name of your choice!</p>
+        <div class="flex justify-center items-center mt-6">
+            <input type="text" placeholder="Search a Movie..."
+                class="w-[600px] text-[16px] px-5 py-3 text-white bg-neutral-800 rounded-bl-2xl rounded-tl-2xl border-none focus:bg-neutral-700 focus:outline-0 transition-all"
+                id="movieName">
+            <button onclick="search()"
+                class="bg-red-500 px-4 py-3 rounded-tr-2xl rounded-br-2xl text-white cursor-pointer border-none w-[140px] hover:bg-red-900 btn">Search
+                Movie</button>
+        </div>
+    </header>
+
+    <div id="container" class="w-[750px] mx-auto my-16">
+        <div class="flex text-neutral-400 w-full justify-between items-center gap-26">
+            <div class="w-[50%]">
+                <h1 class="text-xl font-bold">Title: <span id="title"></span></h1>
+                <p class="">Year: <span id="year"></span></p>
+                <p class="">Rated: <span id="rated"></span></p>
+                <p class="">Genre: <span id="genre"></span></p>
+                <p class="">Director: <span id="director"></span></p>
+                <p class="">Actors: <span id="actors"></span></p>
+                <p class="">Plot: <span id="plot"></span></p>
+                <p class="">Run-time: <span id="run-time"></span></p>
+                <p class="">Language: <span id="lang"></span></p>
+                <p class="">Awards: <span id="awards"></span></p>
+                <p class="">Rating: <span id="ratings"></span></p>
+                <p class="">Meta-score: <span id="metascore"></span></p>
+            </div>
+            <div id="banner" class="relative w-[50%]">
+                <img id="poster" class="w-full rounded-xl object-cover" src="" alt="">
+                <div id="suggestion" class="text-sm font-bold text-red-500 absolute rounded-2xl border-none px-3 py-2 w-fit text-center top-3.5 left-16 worthy boring avg"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div id="error" class="text-4xl text-neutral-200 text-center font-bold mt-36"></div>
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
